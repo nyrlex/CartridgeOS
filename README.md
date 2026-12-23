@@ -5,7 +5,7 @@
 
 *IMPORTANT*
 
- The launcher was build 100% by AI (Claude) keep that in mind!
+ The launcher was build 100% by AI (Claude) keep that in mind! But the app was tested for a really long amount of time but it might still contain some bugs, mail me at nyrlex@proton.me to let me know
 
  The Open Source Files were NOT changed under the fork (they are SAME as the original project) so compiling them will NOT give you the Cartridge OS' image.
 
