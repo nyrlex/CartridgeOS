@@ -4,6 +4,8 @@
 
  The launcher was build 100% by AI (Claude) keep that in mind!
 
+ The Open Source Files were NOT changed under the fork (they are SAME as the original project) so compiling them will NOT give you the Cartridge OS' image.
+
  The description was written with THE HELP OF AI
 
 Cartridge Launcher for R36S
