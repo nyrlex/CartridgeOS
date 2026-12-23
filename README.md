@@ -1,3 +1,6 @@
+
+<img width="1280" height="960" alt="home" src="https://github.com/user-attachments/assets/e8b67951-6e69-4914-9296-9bb689a8e822" />
+
 # Cartridge Os
 
 *IMPORTANT*
